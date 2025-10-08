@@ -1,0 +1,3 @@
+npm create vite@latest pos-multifungsi -- --template react
+cd pos-multifungsi
+npm install
